@@ -1,1 +1,1 @@
-Welcome to the WARNO-DATA wiki!
+Hello and welcome to the official WARNO-DATA wiki page.
