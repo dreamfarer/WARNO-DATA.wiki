@@ -5,5 +5,5 @@ This wiki is split into different sections in order to boost readability, modula
 ### [Data Dictionary](https://github.com/BE3dARt/WARNO-DATA/wiki/Data-Dictionary)
 Dictionary which states and explains the most important variables of the most used .ndf game files.
 
-### [In Depth-Guide](https://github.com/BE3dARt/WARNO-DATA/wiki/In-Depth-Guide)
+### [In Depth-Guide to Game Mechanics](https://github.com/BE3dARt/WARNO-DATA/wiki/In-Depth-Guide)
 Relevant game mechanics like accuracy, damage calculation and many more can be found here.
