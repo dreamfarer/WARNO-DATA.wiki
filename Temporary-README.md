@@ -6,18 +6,31 @@ One of the game's draws is its fine-grained level of combat simulation. You will
 Unfortuntely, you will eventually come to realisation that these cards withhold much important information, crucial characteristics and basic gameplay mechanics. Heck, they even display inaccuracies frequently. Here at **WARNO-DATE** we are determined to change exactely that:
 
 ### The Goal of This Project
-In a first step this project will provide you with easy readable ***.csv*** (Comma-separated values) files of the important configuration files like UniteDescriptor.ndf, which describes every unit in-game, and the associated ***MySQL*** commands in order to create tables for these exact files. Furthermore it mainatins a wiki containing a ***data dictionary*** which will explain every important variable and a ***documentation*** for the most critical game mechanics like accuracy, damage calculation and many more.
+In a first step this project will provide you with easy readable ***.csv*** (Comma-separated values) files of the important configuration files like UniteDescriptor.ndf, which describes every unit in-game, and the associated ***MySQL*** commands in order to create tables for these exact files. Furthermore it mainatins a wiki containing a ***data dictionary*** which will explain every important variable and a ***documentation*** for the most critical game mechanics like accuracy, damage calculation and many more. The continuation will see the of a free of charge API where everyone will be able to receive data on units over the internet via .json.
 
 ### Official Wiki
 This project's own official wiki is hosted here on [GitHub](https://github.com/BE3dARt/WARNO-DATA/wiki). Use the following table of contens to navigate its various subsections.
 
-### [Data Dictionary](https://github.com/BE3dARt/WARNO-DATA/wiki/Data-Dictionary)
-Dictionary which states and explains the most important variables of the most used .ndf game files.
+[Data Dictionary](https://github.com/BE3dARt/WARNO-DATA/wiki/Data-Dictionary)\
+This chapter maintains a dictionary which states and explains the most important variables of the most used .ndf game files like UniteDescriptor.ndf, WeaponDescriptor.ndf and many more. 
 
-### [In Depth-Guide to Game Mechanics](https://github.com/BE3dARt/WARNO-DATA/wiki/In-Depth-Guide)
-Relevant game mechanics like accuracy, damage calculation and many more can be found here.
+[In Depth-Guide to Game Mechanics](https://github.com/BE3dARt/WARNO-DATA/wiki/In-Depth-Guide)\
+Holds relevant game mechanics like accuracy, damage calculation, just to name a few.
 
-### [Getting the Data](https://github.com/BE3dARt/WARNO-DATA/wiki/Getting-the-Data)
+[Getting the Data](https://github.com/BE3dARt/WARNO-DATA/wiki/Getting-the-Data)\
+A tutorial on how to download and further process the exported .csv configuration files.
 
-### [Python Data Exporter](https://github.com/BE3dARt/WARNO-DATA/wiki/Python-Data-Exporter)
-Although each python script is commented, you will find important information and guides on how the script works, can be executed and what needs to be changed in order to add new files to the extractor.
+[Python Data Exporter](https://github.com/BE3dARt/WARNO-DATA/wiki/Python-Data-Exporter)\
+Although each python script is commented, this chapter will guide you through various parts of the python exporter; structure, requierements, how to run it and what needs to be changed in order to add new files to the extractor.
+
+### Word of Thanks
+I wanted to thank the following beautiful people and the whole WARNO community on [Discord](https://discord.gg/ruDBq9SFB4). Without them, this project would have gone nowhere:
+* **eMeM** for the *calculation of road speed*, a guess on *recource tickets*, help with *experience & veterancy* and the discussion over *stress, suppression, cohesion and morale* and *damage calculation*.
+* **unipus** for pointing me towards the right direction in *AP damage for kinetic weapons*.
+* **gagarin** for helping me finding the variable causing *filter by category* in the in-game armory.
+* **Iris** for helping me getting in-game displayed *accuracy* right.
+* **Terminus Est** for defining *Salves* and *SalvoStockIndex* in WeaponDescriptor.ndf and having a discussion with me about the accuracy and damage calculation.
+* **swizzlewizzle** for having a discussion with me about the damage calculation.
+
+### Copyright Notice
+Each and every bit of the gathered data belongs to [Eugen Systems](https://eugensystems.com/). This project will always be free of charge and dedicated to serve the awesome WARNO community.
