@@ -13,7 +13,7 @@ Unfortunately, you will eventually come to the realization that these cards with
 * Unlimited and free of charge ***API*** where everyone will be able to receive data on units over the internet via the industry standard data interchange format ***.json***.
 
 ### Official Wiki
-This project's own official wiki is hosted here on [GitHub](https://github.com/BE3dARt/WARNO-DATA/wiki). Use the following table of contens to navigate its various subsections.
+This project's own official wiki is hosted here on [GitHub](https://github.com/BE3dARt/WARNO-DATA/wiki). Use the following table of content to navigate its various subsections.
 
 [Data Dictionary](https://github.com/BE3dARt/WARNO-DATA/wiki/Data-Dictionary)\
 This chapter maintains a dictionary which states and explains the most important variables of the most used .ndf game files like UniteDescriptor.ndf, WeaponDescriptor.ndf and many more. 
@@ -25,7 +25,7 @@ Holds relevant game mechanics like accuracy, damage calculation, just to name a 
 A tutorial on how to download and further process the exported .csv configuration files.
 
 [Python Data Exporter](https://github.com/BE3dARt/WARNO-DATA/wiki/Python-Data-Exporter)\
-Although each python script is commented, this chapter will guide you through various parts of the python exporter; structure, requierements, how to run it and what needs to be changed in order to add new files to the extractor.
+Although each python script is commented, this chapter will guide you through various parts of the python exporter; structure, requirements, how to run it and what needs to be changed in order to add new files to the extractor.
 
 ### Word of Thanks
 I wanted to thank the following beautiful people and the whole WARNO community on [Discord](https://discord.gg/ruDBq9SFB4). Without them, this project would have gone nowhere:
