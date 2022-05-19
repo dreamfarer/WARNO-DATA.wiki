@@ -6,11 +6,11 @@ One of the game's draws is its fine-grained level of combat simulation. You will
 Unfortuntely, you will eventually come to realisation that these cards withhold much important information and crucial characteristics. Heck, they even display inaccuracies frequently. Here at **WARNO-DATE** we are determined to change exactely that:
 
 ### The Goal of This Project
-* Provide easy readable ***.csv*** (Comma-separated values) files of the important configuration files like *UniteDescriptor.ndf*, *WeaponDescriptor.ndf* and many more. 
-* A guide on how to adjust the python data exporter scripts to support more .ndf files.
-* ***MySQL commands*** in order to simply create tables for these before created .csv files.
-* A wiki containing a ***data dictionary*** which will explain every important variable and a ***documentation*** for the most critical game mechanics like accuracy, damage calculation and many more. 
-* A ulimited and free of charge API where everyone will be able to receive data on units over the internet via .json.
+* Provide easy readable ***.csv*** (comma-separated values) files of the important data files like *UniteDescriptor.ndf*, *WeaponDescriptor.ndf* and many more. Import of the csv-format is natively supported by applications like Excel and MySQL Workbench.
+* ***SQL query templates*** in order to simply create tables for these before created .csv files.
+* ***Guide*** on how to adjust the python data exporter scripts to support further .ndf files.
+* ***Wiki*** containing a dictionary which explains every important data variable and a documentation for the most crucial game mechanics like accuracy, damage calculation and many more.
+* Unlimited and free of charge ***API*** where everyone will be able to receive data on units over the internet via the industry standard data interchange format ***.json***.
 
 ### Official Wiki
 This project's own official wiki is hosted here on [GitHub](https://github.com/BE3dARt/WARNO-DATA/wiki). Use the following table of contens to navigate its various subsections.
