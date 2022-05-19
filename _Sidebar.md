@@ -13,3 +13,7 @@
 [Experience & Veterancy](https://github.com/BE3dARt/WARNO-DATA/wiki/In-Depth-Guide#experience--veterancy)\
 [Stress, Suppression, Cohesion and Morale](https://github.com/BE3dARt/WARNO-DATA/wiki/In-Depth-Guide#stress-suppression-cohesion-and-morale)
 
+### [Getting the Data](https://github.com/BE3dARt/WARNO-DATA/wiki/Getting-the-Data)
+
+### [Python Data Exporter](https://github.com/BE3dARt/WARNO-DATA/wiki/Python-Data-Exporter)
+
