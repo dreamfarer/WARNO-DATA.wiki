@@ -3,10 +3,14 @@ WARNO is the newest addition to the French studio [Eugen Systems'](https://eugen
 
 One of the game's draws is its fine-grained level of combat simulation. You will be building "decks" of units based on a multitude of different stats displayed on its unit "card": From road speed over supply cost to armored-piercing capabilities, just to name a few.
 
-Unfortuntely, you will eventually come to realisation that these cards withhold much important information, crucial characteristics and basic gameplay mechanics. Heck, they even display inaccuracies frequently. Here at **WARNO-DATE** we are determined to change exactely that:
+Unfortuntely, you will eventually come to realisation that these cards withhold much important information and crucial characteristics. Heck, they even display inaccuracies frequently. Here at **WARNO-DATE** we are determined to change exactely that:
 
 ### The Goal of This Project
-In a first step this project will provide you with easy readable ***.csv*** (Comma-separated values) files of the important configuration files like UniteDescriptor.ndf, which describes every unit in-game, and the associated ***MySQL*** commands in order to create tables for these exact files. Furthermore it mainatins a wiki containing a ***data dictionary*** which will explain every important variable and a ***documentation*** for the most critical game mechanics like accuracy, damage calculation and many more. The continuation will see the of a free of charge API where everyone will be able to receive data on units over the internet via .json.
+* Provide easy readable ***.csv*** (Comma-separated values) files of the important configuration files like *UniteDescriptor.ndf*, *WeaponDescriptor.ndf* and many more. 
+* A guide on how to adjust the python data exporter scripts to support more .ndf files.
+* ***MySQL commands*** in order to simply create tables for these before created .csv files.
+* A wiki containing a ***data dictionary*** which will explain every important variable and a ***documentation*** for the most critical game mechanics like accuracy, damage calculation and many more. 
+* A ulimited and free of charge API where everyone will be able to receive data on units over the internet via .json.
 
 ### Official Wiki
 This project's own official wiki is hosted here on [GitHub](https://github.com/BE3dARt/WARNO-DATA/wiki). Use the following table of contens to navigate its various subsections.
