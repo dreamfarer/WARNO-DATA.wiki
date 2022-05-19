@@ -1,9 +1,9 @@
 ### About WARNO
-WARNO is the newest addition to the French studio [Eugen Systems'](https://eugensystems.com/) glorious range of real time tactics games. It is currently available as Early Access on [Steam](https://store.steampowered.com/app/1611600/WARNO/). As the spiritual successor to the acclaimed *Wargame* series, WARNO is the ultimate next-gen World War III battle simulator boasting hundreds of the Cold War-era's most legendary units from NATO and the Warsaw Pact.
+WARNO is the newest addition to the French studio [Eugen Systems'](https://eugensystems.com/) glorious range of real time tactics games. It is currently available as Early Access on [Steam](https://store.steampowered.com/app/1611600/WARNO/). As the spiritual successor to the acclaimed *Wargame* series, WARNO is the ultimate next-gen World War III battle simulator, boasting hundreds of the Cold War-era's most legendary units from NATO and the Warsaw Pact.
 
 One of the game's draws is its fine-grained level of combat simulation. You will be building "decks" of units based on a multitude of different stats displayed on its unit "card": From road speed over supply cost to armored-piercing capabilities, just to name a few.
 
-Unfortuntely, you will eventually come to realisation that these cards withhold much important information and crucial characteristics. Heck, they even display inaccuracies frequently. Here at **WARNO-DATE** we are determined to change exactely that:
+Unfortunately, you will eventually come to the realization that these cards withhold much important information and crucial characteristics. Heck, they even display inaccuracies frequently. Here at **WARNO-DATE** we are determined to change exactly that:
 
 ### The Goal of This Project
 * Provide easy readable ***.csv*** (comma-separated values) files of the important data files like *UniteDescriptor.ndf*, *WeaponDescriptor.ndf* and many more. Import of the csv-format is natively supported by applications like Excel and MySQL Workbench.
