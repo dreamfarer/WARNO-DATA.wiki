@@ -22,6 +22,7 @@ All useful values to be found in `UniteDescriptor.ndf`
 <details><summary><kbd>int</kbd> Resource_CommandPoints</summary><p></p></details>
 <details><summary><kbd>str</kbd> UpgradeFromUnit</summary><p> Predecessor</p></details>
 <details><summary><kbd>des</kbd> TInfluenceScoutModuleDescriptor (Reveal Influenece)</summary><p> Descriptor is empty for every unit, however, if its header is present it triggers <b>Reveal Influenece</b> to be set to <b>yes</b> in the in-game armory. Furthermore, it will show you the blue/red dividing lines when a zone is contested, helping you to guess the enemy command vehicle's (CVs) location.</p></details>
+<details><summary><kbd>flt</kbd> DeploymentShift</summary><p> If the descriptor is present it states how far the unit can be forward deployed.</p></details>
 
 ### Damage
 <details><summary><kbd>ref</kbd> StunDamagesRegen</summary><p> </p></details>
